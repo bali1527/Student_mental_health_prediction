@@ -1,0 +1,77 @@
+<html>
+<head>
+<title>SMH</title>
+<link rel="icon" type="image/jpg" href="F:/Miniproject/assets/images/favicon.jpg">
+<link rel="stylesheet" href="assets/css/prostyle.css">
+</head>
+
+<body>
+
+<div class="inputs">
+	<form action="{{ url_for('predict')}}" method="post">
+		<h1>Student mental health</h1>
+		<div class="input-box">
+			<input list="text" placeholder="Gender" name="Gender"
+			required>
+			<datalist id ="text">
+			    <option value="Male">
+				<option value="Female">
+			</datalist>
+		</div>
+		<div class="input-box">
+			<input type="number" placeholder="Age" min="1" max="100" name="age"
+			=required>
+		</div>
+		<div class="input-box">
+			<input type="number" placeholder="What is your current year of study? " min="1" max="4" name="year"
+			required>
+		</div>
+		<div class="input-box">
+			<input type="number" placeholder="What is your CGPA?(min=0/max=4.00)" min="0" max="4.00" name="CGPA"
+			required>
+		</div>
+		<div class="input-box">
+			<input list="Marital" placeholder="Marital status" name="marital status"required>
+			<datalist id ="Marital">
+			    <option value="Yes">
+				<option value="No">
+			</datalist>
+			
+		</div>
+		<div class="input-box">
+			<input list="Depression" placeholder="Do you have Depression?" name="Depression"
+			required>
+			<datalist id ="Depression">
+			    <option value="Yes">
+				<option value="No">
+			</datalist>
+		</div>
+		<div class="input-box">
+			<input list="Anxiety" placeholder="Do you have Anxiety?" name="Anxiety"
+			required>
+			<datalist id ="Anxiety">
+			    <option value="Yes">
+				<option value="No">
+			</datalist>
+		</div>
+		<div class="input-box">
+			<input list="Panic" placeholder="Do you have Panic attack?"name="Panic attack"
+			required>
+			<datalist id ="Panic">
+			    <option value="Yes">
+				<option value="No">
+			</datalist>
+		</div>
+		<div class="input-box">
+			<input list="treatment" placeholder="Did you seek any specialist for a treatment?" name="treatment"
+			required>
+			<datalist id ="treatment">
+			    <option value="Yes">
+				<option value="No">
+			</datalist>
+		</div>
+		<button type="submit" class="btn">Submit</button>
+	</form>		
+</div>
+</body>
+</html>
